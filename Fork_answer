@@ -1,0 +1,7 @@
+ we can make changes to the original repo when we:
+fork the repo---->make changes in your fork------>open a Pull Request
+The owner of the original repo: Reviews your changes,Approves them,Merges them
+Only after merge do your changes appear in the original repo.
+
+<Exception> (when direct changes ARE possible)
+i can push directly to the original repo only if i am The owner, or Added as a collaborator, or A member of the organization with write access
